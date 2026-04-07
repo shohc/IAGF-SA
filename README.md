@@ -50,18 +50,6 @@ If you use this work in your research, please cite:
 }
 ```
 
-## Authors
-
-- [Sihan Chen](https://github.com/shohc) 🇭🇰 HKU
-- Hang Xu 🇭🇰 HKU
-- Yupu Lu 🇭🇰 HKU
-- Chen Wang 🇭🇰 HKU
-- Benfang Duan 
-- Ruixing Jia 🇭🇰 HKU
-- [Jia Pan](https://www.hku.hk) 🇭🇰 HKU
-
-**Institution**: School of Computing and Data Science, The University of Hong Kong
-
 ## License
 
 See [LICENSE](LICENSE) for details.
