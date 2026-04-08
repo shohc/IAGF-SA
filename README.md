@@ -25,16 +25,28 @@ The core of IAGF-SA is the **Impedance-Driven Anisotropic Guidance Field (IAGF)*
 
 ### Core Principle
 
-Inspired by impedance control, IAGF adaptively modulates the robot's dynamic response to human input. The key insight is that the robot's impedance profile itself can serve as an embodied communication channel—conveying robot intent through physical behavior rather than explicit signals.
+Inspired by impedance control, IAGF adaptively modulates the robot's dynamic response to human input. The key insight is that the robot's impedance profile itself can serve as an embodied communication channel—conveying robot intent through physical behavior.
 
 ### Mathematical Formulation
 
-The anisotropic guidance field is characterized by:
-- **Stiffness modulation**: Direction-dependent resistance that communicates desired vs. allowed motion regions
-- **Damping adaptation**: Velocity-dependent feedback that conveys urgency and priority
-- **Guidance anisotropy**: Differentiated response along vs. perpendicular to inferred intent direction
+Concretely, IAGF is an **anisotropic, circle-like virtual field** whose radial length encodes the robot's directional preference. The preference magnitude for the human's input direction is determined by its alignment with the robot's intended direction.
 
-This creates a "virtual guidance field" that humans can naturally perceive and follow, achieving bidirectional human-robot understanding.
+This field acts as an **impedance modulation map** that scales damping or stiffness parameters by the alignment degree, and applies them along the current motion direction to shape the robot's dynamic response—rendering it either sluggish or agile. This enables operators to intuitively perceive directional alignment with the robot's intent and receive implicit guidance for smoother coordination.
+
+#### Adaptive Mechanisms
+
+IAGF dynamically adapts to the robot's intent and system state through two mechanisms:
+
+1. **Field Shape Adjustment**: Adjusting the overall size and shape of the virtual field
+2. **Mode Switching**: Switching between two complementary modes:
+   - **Passive Damping Modulation**: Velocity-dependent resistance
+   - **Active Stiffness Modulation**: Position-dependent guidance
+
+These mechanisms enable the communication channel to convey continuous, rich information that reflects the evolution of interaction.
+
+#### Multi-Objective Fusion
+
+Furthermore, multiple IAGFs can be instantiated for distinct objectives (e.g., goal-directed tasks, singularity avoidance) and fused via a **superposition mechanism**, ensuring broad applicability across diverse interaction scenarios.
 
 ---
 
@@ -44,8 +56,8 @@ The above IAGF principle is deployed through the following pipeline:
 
 1. **Goal Inference**: Interprets user's intent from control inputs (e.g., joystick signals)
 2. **Robot Decision**: Autonomous policy generates an assistive command
-3. **Action Blending**: Fuses user's and robot's commands with impedance-driven anisotropic guidance
-4. **Embodied Communication Channel**: Physically-grounded intent communication through adaptive impedance modulation
+3. **Action Blending**: Fuses user's and robot's commands 
+
 
 ## User Studies
 
