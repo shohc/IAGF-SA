@@ -1,6 +1,8 @@
 # IAGF-SA: Impedance-Driven Anisotropic Guidance Field Enhanced Shared Autonomy
 
-[IEEE Robotics and Automation Letters | Accepted April 2026](https://ieeexplore.ieee.org/)
+[IEEE Robotics and Automation Letters | Accepted March 2026](https://ieeexplore.ieee.org/)
+
+[**Paper PDF**]() &nbsp;|&nbsp; [**Supplementary Material**]()
 
 ## Overview
 
@@ -17,9 +19,28 @@ IAGF-SA addresses this gap by extending SA with an **embodied (physically-ground
 - 🎯 **Improved Task Performance**: User studies demonstrate performance gains across multiple scenarios
 - ⌨️ **Two Teleoperation Interfaces**: Compatible with different input devices
 
-## Method
+## IAGF: The Core Method
 
-Inspired by impedance control, IAGF-SA adaptively modulates the robot's dynamic response to human input:
+The core of IAGF-SA is the **Impedance-Driven Anisotropic Guidance Field (IAGF)**, which enables physically-grounded robot intent communication through adaptive impedance modulation.
+
+### Core Principle
+
+Inspired by impedance control, IAGF adaptively modulates the robot's dynamic response to human input. The key insight is that the robot's impedance profile itself can serve as an embodied communication channel—conveying robot intent through physical behavior rather than explicit signals.
+
+### Mathematical Formulation
+
+The anisotropic guidance field is characterized by:
+- **Stiffness modulation**: Direction-dependent resistance that communicates desired vs. allowed motion regions
+- **Damping adaptation**: Velocity-dependent feedback that conveys urgency and priority
+- **Guidance anisotropy**: Differentiated response along vs. perpendicular to inferred intent direction
+
+This creates a "virtual guidance field" that humans can naturally perceive and follow, achieving bidirectional human-robot understanding.
+
+---
+
+### Deployment Pipeline (Implementation Details)
+
+The above IAGF principle is deployed through the following pipeline:
 
 1. **Goal Inference**: Interprets user's intent from control inputs (e.g., joystick signals)
 2. **Robot Decision**: Autonomous policy generates an assistive command
