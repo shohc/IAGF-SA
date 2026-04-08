@@ -2,7 +2,7 @@
 
 [IEEE Robotics and Automation Letters | Accepted March 2026](https://ieeexplore.ieee.org/)
 
-[**Paper PDF**]() &nbsp;|&nbsp; [**Supplementary Material**]()
+[**Paper PDF**]() &nbsp;|&nbsp; [**Supplementary Material**](Supplementary_Materials.pdf)
 
 ## Overview
 
