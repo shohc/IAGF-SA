@@ -39,8 +39,8 @@ IAGF dynamically adapts to the robot's intent and system state through two mecha
 
 1. **Field Shape Adjustment**: Adjusting the overall size and shape of the virtual field
 2. **Mode Switching**: Switching between two complementary modes:
-   - **Passive Damping Modulation**: Velocity-dependent resistance
-   - **Active Stiffness Modulation**: Position-dependent guidance
+   - **Passive Damping Modulation**
+   - **Active Stiffness Modulation**
 
 These mechanisms enable the communication channel to convey continuous, rich information that reflects the evolution of interaction.
 
